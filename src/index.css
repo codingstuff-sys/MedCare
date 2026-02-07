@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #5e8c61; /* Sage Green */
+  --color-primary-dark: #406343;
+  --color-primary-light: #9dbca1;
+  --color-secondary: #d8a7b1; /* Dusty Rose */
+  --font-family-sans: "Quicksand", sans-serif;
+}
+
+:root {
+  font-family: "Quicksand", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 500; /* Slightly bolder for readability */
+
+  color-scheme: light dark;
+  color: rgba(60, 60, 60, 0.87); /* Softer black */
+  background-color: #faf9f6; /* Off white */
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #faf9f6;
+  color: #44403c; /* Stone 700 */
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Base font size classes for accessibility */
+.text-scale-100 { font-size: 1rem; }
+.text-scale-110 { font-size: 1.1rem; }
+.text-scale-125 { font-size: 1.25rem; }
+.text-scale-150 { font-size: 1.5rem; }

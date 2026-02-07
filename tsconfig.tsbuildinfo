@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/context/appcontext.tsx","./src/pages/appointmentspage.tsx","./src/pages/habitspage.tsx","./src/pages/homepage.tsx","./src/pages/medspage.tsx","./src/pages/settingspage.tsx","./src/types/index.ts","./src/utils/time.ts"],"version":"5.9.3"}
